@@ -34,6 +34,8 @@
   </div>
   <div class="card">
     <div class="card-title">📊 Твой прогресс</div>
+    <div id="homeXpRank" style="font-weight:600;margin-bottom:8px"></div>
+    <details style="margin:8px 0;font-size:13px"><summary>Как получить XP?</summary><p>До 100 XP за миссию: верные ответы, практическая работа, завершение и рефлексия. За освоение каждого дополнительного маршрута — ещё 20 XP. Ошибки и подсказки не уменьшают опыт. Баллы за лучший результат начисляются при сохранении отчёта. Повтор не дублирует опыт. XP не является школьной оценкой.</p></details>
     <div class="progress-bar"><div class="progress-fill" id="homeProgress" style="width:0%"></div></div>
     <div class="progress-text">
       <span id="homeProgressText">Пройдено 0 из 23 миссий</span>
@@ -113,7 +115,7 @@
 <div class="screen" id="screen-profile">
   <div class="profile-avatar" id="profileAvatar">🧭</div>
   <div class="profile-name" id="profileName">Исследователь</div>
-  <div class="profile-role">Ученик 8 класса · GEO LAB 8</div>
+  <div class="profile-role">Ученик 8 класса · GEO LAB 8</div><div id="profileXpRank" style="text-align:center;margin:10px 0;font-weight:600"></div>
   <div class="stats-grid">
     <div class="stat-card"><div class="stat-value" id="statXp">0</div><div class="stat-label">Опыт XP</div></div>
     <div class="stat-card"><div class="stat-value" id="statMissions">0</div><div class="stat-label">Миссий</div></div>
@@ -137,7 +139,7 @@
     <button class="btn-secondary btn-danger" onclick="App.resetProgress()">🗑 Сбросить прогресс</button>
   </div>
   <div class="card" style="background:#F8F9FA;text-align:center;font-size:12px;color:var(--text-light)">
-    <div>GEO LAB 8 · версия 5.0 · пилот</div>
+    <div>GEO LAB 8 · версия 5.1 · XP</div>
     <div style="margin-top:4px">Автор: Ломакина С.С., учитель географии</div>
     <div style="margin-top:4px">📧 Отчёты: svetik.lighting@mail.ru</div>
   </div>
